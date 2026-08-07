@@ -43,7 +43,7 @@ export default function ProjectLinks({
                     rel="noopener noreferrer"
                     className={`
             flex h-11 items-center justify-center gap-2 rounded-xl
-            bg-primary px-5
+            bg-white px-5
             text-sm font-semibold text-black
             transition-all duration-300
             hover:scale-[1.02]

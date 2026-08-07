@@ -34,7 +34,7 @@ export const projectsData = [
 
         github: "https://github.com/cleysonxp",
 
-        demo: "",
+        demo: "https://world-cup-chronicles-two.vercel.app/",
 
     },
 

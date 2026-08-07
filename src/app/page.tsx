@@ -33,15 +33,3 @@ export default function Home() {
     </main>
   );
 }
-
-// projects/
-// │
-// ├── Projects.tsx
-// ├── ProjectsHeader.tsx
-// ├── ProjectsGrid.tsx
-// ├── ProjectCard.tsx
-// ├── ProjectFeatures.tsx
-// ├── ProjectTech.tsx
-// ├── ProjectLinks.tsx
-// ├── ProjectStatus.tsx
-// └── projectsData.ts

@@ -6,10 +6,8 @@ import SkillsStats from "./SkillsStats";
 
 export default function Skills() {
     return (
-        <section
-            id="skills"
-            className="relative overflow-hidden bg-dark py-32"
-        >
+        <section id="skills" className="relative overflow-hidden bg-dark-alt py-32">
+
             <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
                 <SkillsHeader />

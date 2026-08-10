@@ -13,7 +13,7 @@ export const projectsData = [
         description:
             "Aplicação Full Stack para consulta das Copas do Mundo, com suporte a múltiplos idiomas, estatísticas e gerenciamento de dados.",
 
-        image: "/projects/worldcup.png",
+        image: "/images/worldcup.png",
 
         technologies: [
             "Next.js",
@@ -32,7 +32,7 @@ export const projectsData = [
             "Layout responsivo",
         ],
 
-        github: "https://github.com/cleysonxp",
+        github: "https://github.com/cleysonxp/world-cup-chronicles-api",
 
         demo: "https://world-cup-chronicles-two.vercel.app/",
 
@@ -52,7 +52,7 @@ export const projectsData = [
         description:
             "Sistema para denúncias ambientais, permitindo registrar ocorrências com localização, imagens e acompanhamento do processo.",
 
-        image: "/projects/ecotec.png",
+        image: "/images/ecotec.png",
 
         technologies: [
             "React",
@@ -70,7 +70,7 @@ export const projectsData = [
             "Arquitetura em camadas",
         ],
 
-        github: "",
+        github: "https://github.com/cleysonxp/ECOTEC",
 
         demo: "",
 
@@ -90,7 +90,7 @@ export const projectsData = [
         description:
             "Sistema web para gerenciamento de um Pet Shop utilizando Server Side Rendering.",
 
-        image: "/projects/petdevshop.png",
+        image: "/images/petdevshop.png",
 
         technologies: [
             "Node.js",
@@ -124,9 +124,9 @@ export const projectsData = [
         status: "Concluído",
 
         description:
-            "API REST para gerenciamento de filmes e séries utilizando ASP.NET.",
+            "API REST desenvolvida em ASP.NET Core para gerenciamento de filmes e séries, com operações de cadastro, consulta, atualização e remoção de filmes, séries, atores e gêneros. O projeto utiliza Entity Framework Core para persistência de dados, SQL Server como banco de dados e Swagger/OpenAPI para documentação e testes dos endpoints.",
 
-        image: "/projects/cineflix.png",
+        image: "/images/cineflix.png",
 
         technologies: [
             "C#",
@@ -159,9 +159,9 @@ export const projectsData = [
         status: "Concluído",
 
         description:
-            "API REST para gerenciamento de médicos, pacientes e consultas.",
+            "API REST desenvolvida em Java e Spring Boot para gerenciamento de consultas médicas, com cadastro e gerenciamento de médicos e pacientes, autenticação de usuários e agendamento de consultas. Utiliza Spring Data JPA, MySQL, Flyway, Spring Security e Swagger/OpenAPI.",
 
-        image: "/projects/api-medica.png",
+        image: "/images/api-medica.png",
 
         technologies: [
             "Java",
@@ -196,7 +196,7 @@ export const projectsData = [
         description:
             "Aplicação React para cálculo de IMC com feedback automático.",
 
-        image: "/projects/imc.png",
+        image: "/images/imc.png",
 
         technologies: [
             "React",
@@ -230,7 +230,7 @@ export const projectsData = [
         description:
             "Gerenciador de tarefas utilizando React e LocalStorage.",
 
-        image: "/projects/todo.png",
+        image: "/images/todo.png",
 
         technologies: [
             "React",

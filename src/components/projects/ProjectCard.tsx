@@ -35,7 +35,7 @@ export default function ProjectCard({
             whileHover={{ y: -8 }}
             viewport={{ once: true }}
             transition={{ duration: .6 }}
-            className="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl"
+            className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl"
         >
             {/* Imagem */}
 
@@ -54,25 +54,33 @@ export default function ProjectCard({
 
                 {/* Categoria */}
 
-                <span className="absolute left-5 top-5 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-300 backdrop-blur">
+                {/* <span className="absolute left-5 top-5 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-300 backdrop-blur">
 
                     {project.category}
 
-                </span>
+                </span> */}
 
                 {/* Status */}
 
-                <div className="absolute right-5 top-5">
+                {/* <div className="absolute right-5 top-5">
 
                     <ProjectStatus status={project.status} />
 
-                </div>
+                </div> */}
 
             </div>
 
             {/* Conteúdo */}
 
-            <div className="p-8">
+            <div className="flex flex-1 flex-col p-8">
+
+                <div className="mb-5 flex items-center justify-between gap-3">
+                    <span className="rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-300">
+                        {project.category}
+                    </span>
+
+                    <ProjectStatus status={project.status} />
+                </div>
 
                 <h3 className="text-2xl font-bold text-white">
 

@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Navbar } from "@/components/layout/Nav";
-import { Footer } from "@/components/layout/Footer";
-import { ThemeProvider } from "@/components/ThemeContext"; // ✅ importar provider
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,23 +13,25 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cleyson.dev",
-  description: "Portfólio do Cleyson Soares — Desenvolvedor Back-End",
+  title: "Cleyson Soares | Desenvolvedor de Software",
+  description: "Desenvolvedor de Software com foco em C#/.NET, engenharia backend e desenvolvimento de aplicações Full Stack.",
+  openGraph: {
+    title: "Cleyson Soares | Desenvolvedor de Software",
+    description: "Conheça minha trajetória profissional, projetos e experiência com desenvolvimento de software.",
+    locale: "pt_BR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
+    <html lang="pt-BR">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        <ThemeProvider> 
-          <Navbar />
-          {children}
-          <Footer />
-        </ThemeProvider>
+        {children}
       </body>
     </html>
   );

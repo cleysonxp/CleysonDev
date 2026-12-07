@@ -18,21 +18,19 @@ export function Hero() {
                     <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }}>
                         <p className="flex items-center gap-3 font-mono text-[11px] tracking-[0.25em] text-[#E36B3F]">
                             <span className="h-px w-8 bg-[#E36B3F]" />
-                            SOFTWARE ENGINEER / PORTFOLIO
+                            DESENVOLVEDOR DE SOFTWARE / PORTFÓLIO
                         </p>
 
                         <h1 className="mt-10 max-w-4xl text-6xl font-semibold leading-[0.98] tracking-[-0.06em] text-[#E7E2D8] sm:text-7xl lg:text-[100px]">
-                            I build
+                            Desenvolvo
                             <br />
-                            software with
+                            software com
                             <br />
-                            <span className="font-serif italic font-normal text-[#E36B3F]">purpose.</span>
+                            <span className="font-serif italic font-normal text-[#E36B3F]">propósito.</span>
                         </h1>
 
                         <p className="mt-10 max-w-xl text-base leading-8 text-[#A39D93] sm:text-lg">
-                            I'm Cleyson Soares, a Software Engineer focused on backend
-                            development, C#/.NET and full stack applications. I enjoy
-                            building reliable solutions that solve real-world problems.
+                            Sou Cleyson Soares, desenvolvedor de software com foco em engenharia backend, C#/.NET e aplicações Full Stack. Gosto de construir soluções confiáveis que resolvem problemas reais.
                         </p>
 
                         <div className="mt-9 flex flex-wrap gap-x-5 gap-y-3">
@@ -45,27 +43,27 @@ export function Hero() {
 
                         <div className="mt-12 flex flex-wrap items-center gap-8">
                             <a href="#projects" className="group flex items-center gap-4 text-sm text-[#E7E2D8]">
-                                Explore my work
+                                Conheça meus projetos
                                 <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#E36B3F] text-[#101010] transition-transform duration-300 group-hover:translate-x-1">
                                     ↗
                                 </span>
                             </a>
 
                             <a href="#contact" className="text-sm text-[#A39D93] transition-colors hover:text-[#E36B3F]">
-                                Get in touch
+                                Entre em contato
                             </a>
                         </div>
                     </motion.div>
 
                     <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1, delay: 0.2 }} className="relative mx-auto w-full max-w-[490px]">
                         <div className="absolute -right-5 -top-5 z-10 font-mono text-[10px] tracking-widest text-[#E36B3F]">
-                            FIG. 001 — PROFILE
+                            FIG. 001 — PERFIL
                         </div>
 
                         <div className="relative aspect-[4/5] overflow-hidden bg-[#25221F]">
                             <Image
                                 src="/images/cleyson-profile.jpg"
-                                alt="Cleyson Soares, Software Engineer"
+                                alt="Cleyson Soares, desenvolvedor de software"
                                 fill
                                 priority
                                 sizes="(max-width: 1024px) 90vw, 40vw"
@@ -76,7 +74,7 @@ export function Hero() {
 
                             <div className="absolute bottom-6 left-6">
                                 <p className="font-mono text-[10px] tracking-[0.2em] text-[#E7E2D8]/70">
-                                    SOFTWARE ENGINEER
+                                    DESENVOLVEDOR DE SOFTWARE
                                 </p>
                                 <p className="mt-2 text-2xl font-semibold tracking-tight text-[#E7E2D8]">
                                     Cleyson Soares<span className="text-[#E36B3F]">.</span>
@@ -86,7 +84,7 @@ export function Hero() {
 
                         <div className="absolute -bottom-5 -left-5 -z-10 h-full w-full border border-[#E36B3F]/40" />
                         <div className="absolute -bottom-12 right-0 font-mono text-[10px] tracking-widest text-[#77736D]">
-                            BRAZIL / SOFTWARE DEVELOPMENT
+                            BRASIL / DESENVOLVIMENTO DE SOFTWARE
                         </div>
                     </motion.div>
                 </div>
@@ -95,10 +93,10 @@ export function Hero() {
             <div className="border-t border-white/10">
                 <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-5 lg:px-12">
                     <span className="font-mono text-[10px] tracking-widest text-[#77736D]">
-                        CRAFTING DIGITAL SOLUTIONS
+                        CRIANDO SOLUÇÕES DIGITAIS
                     </span>
                     <span className="font-mono text-[10px] tracking-widest text-[#77736D]">
-                        SCROLL TO EXPLORE ↓
+                        ROLE PARA EXPLORAR ↓
                     </span>
                 </div>
             </div>

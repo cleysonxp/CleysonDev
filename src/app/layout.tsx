@@ -13,8 +13,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cleyson Soares | Software Engineer",
-  description: "Software Engineer focused on backend development, C#/.NET and modern software solutions.",
+  title: "Cleyson Soares | Desenvolvedor de Software",
+  description: "Desenvolvedor de Software com foco em C#/.NET, engenharia backend e desenvolvimento de aplicações Full Stack.",
+  openGraph: {
+    title: "Cleyson Soares | Desenvolvedor de Software",
+    description: "Conheça minha trajetória profissional, projetos e experiência com desenvolvimento de software.",
+    locale: "pt_BR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

@@ -6,13 +6,13 @@ import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 const contactLinks = [
     {
         label: "LINKEDIN",
-        value: "Connect professionally",
+        value: "Conecte-se profissionalmente",
         href: "https://linkedin.com/in/cleysondev",
         icon: Linkedin,
     },
     {
         label: "GITHUB",
-        value: "Explore my projects",
+        value: "Explore meus projetos",
         href: "https://github.com/cleysonxp",
         icon: Github,
     },
@@ -29,18 +29,18 @@ export function Contact() {
                         <div className="mb-8 flex items-center gap-3 font-mono text-xs tracking-[0.2em] text-[var(--primary)]">
                             <span>06</span>
                             <span>/</span>
-                            <span>CONTACT</span>
+                            <span>CONTATO</span>
                         </div>
 
                         <h2 className="max-w-3xl text-5xl font-medium leading-[1.08] tracking-[-0.055em] text-[var(--foreground)] md:text-7xl lg:text-8xl">
-                            Let's build
+                            Vamos construir
                             <br />
-                            something <span className="font-serif italic text-[var(--primary)]">together.</span>
+                            algo <span className="font-serif italic text-[var(--primary)]">juntos.</span>
                         </h2>
                     </div>
 
                     <p className="max-w-md pb-2 text-base leading-8 text-[var(--muted)] md:text-lg">
-                        I'm always open to discussing new opportunities, interesting projects and meaningful collaborations.
+                        Estou sempre aberto a conversar sobre novas oportunidades, projetos interessantes e colaborações que gerem valor.
                     </p>
                 </div>
 
@@ -54,7 +54,7 @@ export function Contact() {
                 >
                     <div>
                         <span className="mb-3 block font-mono text-[10px] tracking-[0.2em] text-[var(--muted)]">
-                            PREFER TO SEND AN EMAIL?
+                            PREFERE ENVIAR UM E-MAIL?
                         </span>
                         <span className="break-all text-xl font-medium tracking-tight text-[var(--foreground)] transition-colors group-hover:text-[var(--primary)] md:text-3xl lg:text-4xl">
                             cleyson.ribeiro.777@gmail.com
@@ -107,13 +107,13 @@ export function Contact() {
                         </a>
 
                         <span className="font-mono tracking-[0.12em]">
-                            SOFTWARE ENGINEER / FULL STACK DEVELOPER
+                            ENGENHEIRO DE SOFTWARE / DESENVOLVEDOR FULL STACK
                         </span>
 
                         <div className="flex items-center justify-between gap-6 md:justify-end">
                             <span>© {currentYear} Cleyson Soares</span>
-                            <a href="#home" aria-label="Back to top" className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]">
-                                BACK TO TOP
+                            <a href="#home" aria-label="Voltar ao topo" className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]">
+                                VOLTAR AO TOPO
                                 <ArrowDown size={13} className="rotate-180" />
                             </a>
                         </div>

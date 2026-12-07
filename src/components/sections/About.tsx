@@ -1,7 +1,7 @@
 const highlights = [
-    { value: "5+", label: "Years building software" },
-    { value: "Backend", label: "Primary engineering focus" },
-    { value: "Full Stack", label: "Professional experience" },
+    { value: "5+", label: "Anos desenvolvendo software" },
+    { value: "Backend", label: "Principal área de atuação" },
+    { value: "Full Stack", label: "Experiência profissional" },
 ];
 
 export function About() {
@@ -12,34 +12,34 @@ export function About() {
                     <div className="flex flex-col justify-between">
                         <div>
                             <p className="font-mono text-xs tracking-[0.25em] text-[#E36B3F]">
-                                01 / ABOUT ME
+                                01 / SOBRE MIM
                             </p>
 
                             <h2 className="mt-8 max-w-xs text-4xl font-medium leading-[1.1] tracking-tight text-[#E7E2D8] sm:text-5xl">
-                                Engineering with <span className="font-serif italic text-[#E36B3F]">perspective.</span>
+                                Engenharia com <span className="font-serif italic text-[#E36B3F]">visão.</span>
                             </h2>
                         </div>
 
                         <div className="mt-12 hidden lg:block">
                             <div className="h-px w-16 bg-[#E36B3F]" />
                             <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.2em] text-[#77736D]">
-                                A continuous learning journey
+                                Uma jornada de aprendizado contínuo
                             </p>
                         </div>
                     </div>
 
                     <div>
                         <p className="text-2xl font-light leading-relaxed tracking-tight text-[#E7E2D8] sm:text-3xl">
-                            I'm a Software Engineer with approximately five years of professional experience building, maintaining and evolving software solutions.
+                            Sou desenvolvedor de software com aproximadamente cinco anos de experiência profissional na construção, manutenção e evolução de soluções de software.
                         </p>
 
                         <div className="mt-10 grid gap-6 border-l border-[#E36B3F]/40 pl-6 sm:pl-8">
                             <p className="text-base leading-[1.9] text-[#A39D93]">
-                                Throughout my career, I've worked with corporate systems, backend applications, REST APIs and integrations, using technologies such as C#/.NET, PHP and relational databases. I've also contributed to full stack applications, working across different layers of software development.
+                                Ao longo da minha trajetória, trabalhei com sistemas corporativos, aplicações backend, APIs REST e integrações entre sistemas, utilizando tecnologias como C#/.NET, PHP e bancos de dados relacionais. Também participei do desenvolvimento de aplicações Full Stack, atuando em diferentes camadas do desenvolvimento de software.
                             </p>
 
                             <p className="text-base leading-[1.9] text-[#A39D93]">
-                                My main focus is backend engineering, building solutions that are reliable, maintainable and aligned with real business needs. I'm also continuously expanding my knowledge in areas such as Python and Artificial Intelligence.
+                                Meu principal foco é a engenharia backend, com atenção à construção de soluções confiáveis, de fácil manutenção e alinhadas às necessidades reais dos negócios. Também sigo ampliando meus conhecimentos em áreas como Python e Inteligência Artificial.
                             </p>
                         </div>
 
@@ -60,7 +60,7 @@ export function About() {
 
                 <div className="mt-24 flex items-center justify-between border-t border-white/10 pt-5">
                     <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#77736D]">
-                        Background / Philosophy
+                        Trajetória / Filosofia
                     </span>
                     <span className="font-mono text-[10px] text-[#77736D]">
                         01 — 06

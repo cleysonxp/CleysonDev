@@ -1,13 +1,11 @@
 "use client";
 
-import { motion } from "framer-motion";
-
 const navigation = [
-    { label: "About", href: "#about" },
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Expertise", href: "#skills" },
-    { label: "Education", href: "#education" },
+    { label: "Sobre", href: "#about" },
+    { label: "Experiência", href: "#experience" },
+    { label: "Projetos", href: "#projects" },
+    { label: "Conhecimentos", href: "#skills" },
+    { label: "Formação", href: "#education" },
 ];
 
 export function Navbar() {
@@ -27,7 +25,7 @@ export function Navbar() {
                 </div>
 
                 <a href="#contact" className="group flex items-center gap-3 text-xs font-medium text-[#E7E2D8]">
-                    <span className="hidden sm:inline">LET'S TALK</span>
+                    <span className="hidden sm:inline">VAMOS CONVERSAR</span>
                     <span className="flex h-9 w-9 items-center justify-center border border-[#E36B3F]/50 text-[#E36B3F] transition-all duration-300 group-hover:bg-[#E36B3F] group-hover:text-[#101010]">
                         ↗
                     </span>

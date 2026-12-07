@@ -6,22 +6,22 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, ArrowUpRight, X, Github } from "lucide-react";
 
 const gardulaFeatures = [
-    "Account and current balance management",
-    "Credit card and invoice management",
-    "Income and expense transactions",
-    "Transfers between accounts",
-    "Credit card invoice payments",
+    "Gerenciamento de contas e saldos atuais",
+    "Gerenciamento de cartões de crédito e faturas",
+    "Registro de receitas e despesas",
+    "Transferências entre contas",
+    "Pagamento de faturas de cartão de crédito",
 ];
 
 const gardulaTechnologies = [
-    "C#", ".NET 8", "ASP.NET Core Web API", "Entity Framework Core", "MySQL", "JWT", "Unit Testing",
+    "C#", ".NET 8", "ASP.NET Core Web API", "Entity Framework Core", "MySQL", "JWT", "Testes unitários",
 ];
 
 const architecture = [
-    { name: "API", description: "HTTP endpoints & controllers" },
-    { name: "Application", description: "Use cases & orchestration" },
-    { name: "Domain", description: "Entities & business rules" },
-    { name: "Infrastructure", description: "Persistence & integrations" },
+    { name: "API", description: "Endpoints HTTP e controllers" },
+    { name: "Application", description: "Casos de uso e orquestração" },
+    { name: "Domain", description: "Entidades e regras de negócio" },
+    { name: "Infrastructure", description: "Persistência e integrações" },
 ];
 
 const projects = [
@@ -29,85 +29,85 @@ const projects = [
         number: "01",
         name: "World Cup",
         category: "FULL STACK",
-        status: "COMPLETED",
-        description: "A full stack application dedicated to the history of FIFA World Cups, featuring historical data, statistics and an interactive experience.",
+        status: "CONCLUÍDO",
+        description: "Aplicação Full Stack dedicada à história das Copas do Mundo da FIFA, com dados históricos, estatísticas e uma experiência interativa.",
         features: [
-            "Internationalization with 18 languages",
-            "World Cup dashboard",
-            "API consumption",
-            "CRUD operations",
-            "Responsive layout",
+            "Internacionalização em 18 idiomas",
+            "Painel de dados das Copas do Mundo",
+            "Consumo de APIs",
+            "Operações CRUD",
+            "Layout responsivo",
         ],
         technologies: ["Next.js", "React", "TypeScript", "ASP.NET Core", "PostgreSQL", "Tailwind CSS"],
-        image: "/images/projects/project-1.png",
-        imageAlt: "World Cup Chronicles application",
+        image: "/images/projects/worldcup.png",
+        imageAlt: "Aplicação World Cup Chronicles",
         repository: "https://github.com/cleysonxp/world-cup-chronicles-api",
     },
     {
         number: "02",
         name: "EcoTec",
         category: "FULL STACK",
-        status: "IN DEVELOPMENT",
-        description: "An environmental reporting platform developed to help users register and manage environmental incidents.",
+        status: "EM DESENVOLVIMENTO",
+        description: "Plataforma de denúncias ambientais desenvolvida para permitir que usuários registrem e gerenciem ocorrências relacionadas ao meio ambiente.",
         features: [
-            "Mobile application",
-            "Environmental report registration",
-            "Image uploads",
-            "Backend API",
+            "Aplicativo mobile",
+            "Registro de denúncias ambientais",
+            "Envio de imagens",
+            "API backend",
         ],
         technologies: ["React Native", "Expo", "C#", ".NET", "MySQL"],
-        image: "/images/projects/project-2.png",
-        imageAlt: "EcoTec environmental reporting application",
+        image: "/images/projects/ecotec.png",
+        imageAlt: "Aplicativo de denúncias ambientais EcoTec",
         repository: "https://github.com/cleysonxp/ECOTEC",
     },
     {
         number: "03",
         name: "PetDevShop",
         category: "FULL STACK",
-        status: "COMPLETED",
-        description: "A web application for managing a pet shop, built with server-side rendering and organized backend routes.",
+        status: "CONCLUÍDO",
+        description: "Aplicação web para gerenciamento de um pet shop, desenvolvida com renderização no servidor e rotas backend organizadas.",
         features: [
-            "Server-side rendering",
-            "Filters",
-            "MVC architecture",
-            "Organized routes",
+            "Renderização no servidor",
+            "Filtros",
+            "Arquitetura MVC",
+            "Rotas organizadas",
         ],
         technologies: ["Node.js", "Express", "TypeScript", "Mongoose"],
-        image: "/images/projects/project-3.png",
-        imageAlt: "PetDevShop application",
+        image: "/images/projects/petdevshop.png",
+        imageAlt: "Aplicação PetDevShop",
         repository: "https://github.com/cleysonxp/PetDevShop_Node",
     },
     {
         number: "04",
         name: "API Filmes & Séries",
         category: "BACKEND",
-        status: "COMPLETED",
-        description: "A REST API developed with ASP.NET Core for managing movies and TV series, using Entity Framework Core for data persistence.",
+        status: "CONCLUÍDO",
+        description: "API REST desenvolvida com ASP.NET Core para gerenciamento de filmes e séries, utilizando Entity Framework Core para persistência de dados.",
         features: [
-            "CRUD operations",
-            "Swagger documentation",
-            "REST endpoints",
-            "Data persistence",
+            "Operações CRUD",
+            "Documentação Swagger",
+            "Endpoints REST",
+            "Persistência de dados",
         ],
         technologies: ["C#", "ASP.NET Core", "Entity Framework Core", "SQL Server", "Swagger"],
-        image: "/images/projects/project-4.png",
-        imageAlt: "CineFlix API project",
+        image: "/images/projects/cineflix.png",
+        imageAlt: "Projeto CineFlix API",
         repository: "https://github.com/cleysonxp/CineFlix_ASPNET",
     },
     {
         number: "05",
         name: "API Médica",
         category: "BACKEND",
-        status: "COMPLETED",
-        description: "A backend project developed with Java and Spring Boot, focused on API development.",
+        status: "CONCLUÍDO",
+        description: "Projeto backend desenvolvido com Java e Spring Boot, com foco no desenvolvimento de APIs.",
         features: [
-            "REST API",
-            "Java backend development",
+            "API REST",
+            "Desenvolvimento backend com Java",
             "Spring Boot",
         ],
         technologies: ["Java", "Spring Boot", "MySQL"],
-        image: "/images/projects/project-5.png",
-        imageAlt: "Medical API project",
+        image: "/images/projects/api-medica.png",
+        imageAlt: "Projeto API Médica",
         repository: "https://github.com/cleysonxp/springBoot/tree/main/api",
     },
 ];
@@ -121,7 +121,7 @@ function ProjectCard({
     project: Project;
     onClick: () => void;
 }) {
-    const isInDevelopment = project.status === "IN DEVELOPMENT";
+    const isInDevelopment = project.status === "EM DESENVOLVIMENTO";
 
     return (
         <motion.button
@@ -142,7 +142,7 @@ function ProjectCard({
                 <div className="absolute inset-0 bg-gradient-to-t from-[#101010]/70 via-transparent to-transparent" />
 
                 <span className="absolute bottom-4 left-4 font-mono text-[10px] tracking-[0.2em] text-white/90">
-                    PROJECT / {project.number}
+                    PROJETO / {project.number}
                 </span>
 
                 <span className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center border border-white/20 bg-[#101010]/70 text-white transition-colors group-hover:border-[#E36B3F] group-hover:bg-[#E36B3F]">
@@ -183,7 +183,7 @@ function ProjectCard({
 
                 <div className="mt-auto flex items-center justify-between border-t border-white/10 pt-5 mt-6">
                     <span className="text-xs text-[#A39D93] transition-colors group-hover:text-[#E7E2D8]">
-                        Explore project
+                        Explorar projeto
                     </span>
                     <ArrowUpRight size={15} className="text-[#E36B3F]" />
                 </div>
@@ -221,14 +221,14 @@ function ProjectDetails({
                 <button
                     type="button"
                     onClick={onClose}
-                    aria-label="Close project details"
+                    aria-label="Fechar detalhes do projeto"
                     className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center border border-white/15 text-[#A39D93] transition-colors hover:border-[#E36B3F] hover:text-[#E36B3F]"
                 >
                     <X size={17} />
                 </button>
 
                 <p className="font-mono text-[10px] tracking-[0.2em] text-[#E36B3F]">
-                    PROJECT / {project.number} — {project.category}
+                    PROJETO / {project.number} — {project.category}
                 </p>
 
                 <h3 id="project-dialog-title" className="mt-6 pr-10 text-4xl font-medium tracking-tight text-[#E7E2D8] sm:text-5xl">
@@ -252,7 +252,7 @@ function ProjectDetails({
                 <div className="mt-10 grid gap-10 sm:grid-cols-2">
                     <div>
                         <p className="font-mono text-[10px] tracking-[0.18em] text-[#77736D]">
-                            KEY FEATURES
+                            PRINCIPAIS FUNCIONALIDADES
                         </p>
                         <ul className="mt-5 space-y-3">
                             {project.features.map((feature) => (
@@ -266,7 +266,7 @@ function ProjectDetails({
 
                     <div>
                         <p className="font-mono text-[10px] tracking-[0.18em] text-[#77736D]">
-                            TECHNOLOGIES
+                            TECNOLOGIAS
                         </p>
                         <div className="mt-5 flex flex-wrap gap-2">
                             {project.technologies.map((technology) => (
@@ -286,7 +286,7 @@ function ProjectDetails({
                         className="inline-flex items-center gap-3 text-sm text-[#E7E2D8] transition-colors hover:text-[#E36B3F]"
                     >
                         <Github size={17} />
-                        View source code
+                        Ver código-fonte
                         <ArrowUpRight size={15} />
                     </a>
                 </div>
@@ -314,29 +314,29 @@ export function Projects() {
                 <div className="flex flex-wrap items-end justify-between gap-8">
                     <div>
                         <p className="font-mono text-xs tracking-[0.25em] text-[#E36B3F]">
-                            03 / SELECTED WORK
+                            03 / PROJETOS EM DESTAQUE
                         </p>
                         <h2 className="mt-7 text-4xl font-medium tracking-tight text-[#E7E2D8] sm:text-5xl">
-                            Built with <span className="font-serif italic text-[#E36B3F]">purpose.</span>
+                            Construídos com <span className="font-serif italic text-[#E36B3F]">propósito.</span>
                         </h2>
                     </div>
 
                     <p className="max-w-md text-sm leading-relaxed text-[#A39D93]">
-                        A selection of projects that reflect my approach to software engineering, technical problem-solving and continuous learning.
+                        Uma seleção de projetos que refletem minha abordagem à engenharia de software, à resolução de problemas técnicos e ao aprendizado contínuo.
                     </p>
                 </div>
 
-                {/* Featured project */}
+                {/* Projeto em destaque */}
                 <article className="mt-16 border-y border-white/15">
                     <div className="grid gap-10 py-9 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14 lg:py-11">
                         <div>
                             <div className="flex flex-wrap items-center gap-3">
                                 <span className="font-mono text-[10px] tracking-[0.18em] text-[#E36B3F]">
-                                    FEATURED PROJECT / 01
+                                    PROJETO EM DESTAQUE / 01
                                 </span>
                                 <span className="h-px w-7 bg-[#E36B3F]/50" />
                                 <span className="font-mono text-[9px] text-[#77736D]">
-                                    PERSONAL PROJECT
+                                    PROJETO PESSOAL
                                 </span>
                             </div>
 
@@ -345,15 +345,15 @@ export function Projects() {
                             </h3>
 
                             <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-[#A39D93]">
-                                Personal Finance Management System
+                                Sistema de gerenciamento financeiro pessoal
                             </p>
 
                             <p className="mt-7 max-w-lg text-base leading-relaxed text-[#E7E2D8]">
-                                A personal finance application designed to bring accounts, credit cards, transactions and transfers together in one place.
+                                Aplicação de controle financeiro pessoal desenvolvida para reunir contas, cartões de crédito, transações e transferências em um só lugar.
                             </p>
 
                             <p className="mt-3 max-w-lg text-sm leading-[1.8] text-[#A39D93]">
-                                I developed the backend with C# and .NET 8, applying a layered architecture and focusing on business rules, data consistency and maintainable code.
+                                Desenvolvi o backend com C# e .NET 8, aplicando uma arquitetura em camadas e priorizando regras de negócio, consistência dos dados e código de fácil manutenção.
                             </p>
 
                             <div className="mt-8 flex flex-wrap items-center gap-6">
@@ -363,7 +363,7 @@ export function Projects() {
                                     rel="noopener noreferrer"
                                     className="group inline-flex items-center gap-3 text-sm font-medium text-[#E7E2D8] transition-colors hover:text-[#E36B3F]"
                                 >
-                                    Explore source code
+                                    Explorar código-fonte
                                     <ArrowUpRight size={15} className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
                                 </a>
                                 <span className="font-mono text-[10px] uppercase tracking-wider text-[#77736D]">
@@ -376,7 +376,7 @@ export function Projects() {
                             <div className="relative overflow-hidden border border-white/10 bg-[#101010] p-2">
                                 <Image
                                     src="/images/projects/gardula-cards.png"
-                                    alt="Gardula — Credit Card Management dashboard"
+                                    alt="Gardula — painel de gerenciamento de cartões de crédito"
                                     width={1536}
                                     height={1024}
                                     priority
@@ -386,7 +386,7 @@ export function Projects() {
                             </div>
                             <div className="mt-3 flex items-center justify-between">
                                 <span className="font-mono text-[9px] tracking-[0.18em] text-[#A39D93]">
-                                    01 / CREDIT CARD MANAGEMENT
+                                    01 / GERENCIAMENTO DE CARTÕES
                                 </span>
                                 <span className="font-mono text-[9px] text-[#77736D]">
                                     GARDULA
@@ -395,11 +395,11 @@ export function Projects() {
                         </div>
                     </div>
 
-                    {/* Compact project information */}
+                    {/* Informações resumidas do projeto */}
                     <div className="grid gap-8 border-t border-white/10 py-8 lg:grid-cols-[1fr_1fr_0.8fr] lg:gap-10">
                         <div>
                             <p className="font-mono text-[9px] tracking-[0.18em] text-[#77736D]">
-                                CORE CAPABILITIES
+                                FUNCIONALIDADES PRINCIPAIS
                             </p>
                             <ul className="mt-4 space-y-2.5">
                                 {gardulaFeatures.map((feature, index) => (
@@ -415,7 +415,7 @@ export function Projects() {
 
                         <div>
                             <p className="font-mono text-[9px] tracking-[0.18em] text-[#77736D]">
-                                LAYERED ARCHITECTURE
+                                ARQUITETURA EM CAMADAS
                             </p>
                             <div className="mt-4 grid grid-cols-2 gap-2">
                                 {architecture.map((layer, index) => (
@@ -436,7 +436,7 @@ export function Projects() {
 
                         <div>
                             <p className="font-mono text-[9px] tracking-[0.18em] text-[#77736D]">
-                                TECHNOLOGY STACK
+                                TECNOLOGIAS UTILIZADAS
                             </p>
                             <div className="mt-4 flex flex-wrap gap-2">
                                 {gardulaTechnologies.map((technology) => (
@@ -449,18 +449,18 @@ export function Projects() {
                     </div>
                 </article>
 
-                {/* Other projects carousel */}
+                {/* Carrossel de outros projetos */}
                 <div className="mt-20 border-t border-white/15 pt-9">
                     <div className="mb-9 flex flex-wrap items-end justify-between gap-6">
                         <div>
                             <p className="font-mono text-[10px] tracking-[0.2em] text-[#E36B3F]">
-                                02 / MORE PROJECTS
+                                02 / OUTROS PROJETOS
                             </p>
                             <h3 className="mt-5 text-3xl font-medium tracking-tight text-[#E7E2D8] sm:text-4xl">
-                                Different challenges. <span className="font-serif italic text-[#E36B3F]">Different solutions.</span>
+                                Diferentes desafios. <span className="font-serif italic text-[#E36B3F]">Diferentes soluções.</span>
                             </h3>
                             <p className="mt-3 text-sm text-[#A39D93]">
-                                Explore other projects and technical experiences.
+                                Conheça outros projetos e experiências técnicas.
                             </p>
                         </div>
 
@@ -468,7 +468,7 @@ export function Projects() {
                             <button
                                 type="button"
                                 onClick={() => scrollCarousel("left")}
-                                aria-label="Previous projects"
+                                aria-label="Projetos anteriores"
                                 className="flex h-11 w-11 items-center justify-center border border-white/15 text-[#E7E2D8] transition-colors hover:border-[#E36B3F] hover:text-[#E36B3F]"
                             >
                                 <ArrowLeft size={17} />
@@ -476,7 +476,7 @@ export function Projects() {
                             <button
                                 type="button"
                                 onClick={() => scrollCarousel("right")}
-                                aria-label="Next projects"
+                                aria-label="Próximos projetos"
                                 className="flex h-11 w-11 items-center justify-center border border-white/15 text-[#E7E2D8] transition-colors hover:border-[#E36B3F] hover:text-[#E36B3F]"
                             >
                                 <ArrowRight size={17} />
@@ -507,17 +507,17 @@ export function Projects() {
 
                     <div className="mt-4 flex items-center justify-between">
                         <span className="font-mono text-[10px] tracking-[0.15em] text-[#77736D]">
-                            DRAG OR USE ARROWS TO EXPLORE
+                            ARRASTE OU USE AS SETAS PARA EXPLORAR
                         </span>
                         <span className="font-mono text-[10px] text-[#77736D]">
-                            05 PROJECTS
+                            05 PROJETOS
                         </span>
                     </div>
                 </div>
 
                 <div className="mt-20 flex items-center justify-between border-t border-white/10 pt-5">
                     <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#77736D]">
-                        Selected work / Projects
+                        Trabalhos selecionados / Projetos
                     </span>
                     <span className="font-mono text-[10px] text-[#77736D]">
                         03 — 06

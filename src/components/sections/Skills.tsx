@@ -6,63 +6,63 @@ import { ArrowUpRight } from "lucide-react";
 const skillGroups = [
     {
         number: "01",
-        title: "Backend Development",
-        description: "Building APIs, business logic and server-side applications.",
-        level: "CORE FOCUS",
-        technologies: ["C#", ".NET", "ASP.NET Core", "ASP.NET Web Forms", "PHP", "Laravel", "Node.js", "REST APIs"],
+        title: "Desenvolvimento Backend",
+        description: "Desenvolvimento de APIs, regras de negócio e aplicações do lado do servidor.",
+        level: "FOCO PRINCIPAL",
+        technologies: ["C#", ".NET", "ASP.NET Core", "ASP.NET Web Forms", "PHP", "Laravel", "Node.js", "APIs REST"],
     },
     {
         number: "02",
-        title: "Frontend Development",
-        description: "Creating web interfaces and full stack applications.",
-        level: "PROFESSIONAL EXPERIENCE",
+        title: "Desenvolvimento Frontend",
+        description: "Criação de interfaces web e aplicações Full Stack.",
+        level: "EXPERIÊNCIA PROFISSIONAL",
         technologies: ["JavaScript", "TypeScript", "React", "Vue.js", "HTML", "CSS", "Bootstrap", "jQuery"],
     },
     {
         number: "03",
-        title: "Databases",
-        description: "Working with relational databases, queries and data persistence.",
-        level: "PROFESSIONAL EXPERIENCE",
+        title: "Bancos de Dados",
+        description: "Trabalho com bancos de dados relacionais, consultas e persistência de dados.",
+        level: "EXPERIÊNCIA PROFISSIONAL",
         technologies: ["SQL Server", "MySQL", "Entity Framework Core", "SQL", "Stored Procedures"],
     },
     {
         number: "04",
-        title: "Tools & Practices",
-        description: "Supporting development workflows, integrations and team collaboration.",
-        level: "DEVELOPMENT WORKFLOW",
+        title: "Ferramentas e Práticas",
+        description: "Utilização de ferramentas e práticas para apoiar o desenvolvimento, integrações e colaboração em equipe.",
+        level: "FLUXO DE DESENVOLVIMENTO",
         technologies: ["Git", "GitHub", "Docker", "Linux", "JSON", "XML", "Scrum", "Kanban"],
     },
 ];
 
 const exploring = [
     "Python",
-    "Artificial Intelligence",
+    "Inteligência Artificial",
     "LLMs",
-    "AI Agents",
+    "Agentes de IA",
 ];
 
 export function Skills() {
     return (
         <section id="skills" className="overflow-hidden border-t border-white/10 bg-[#101010]">
             <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
-                {/* Section heading */}
+                {/* Cabeçalho da seção */}
                 <div className="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-end">
                     <div>
                         <p className="font-mono text-[10px] tracking-[0.22em] text-[#E36B3F] sm:text-xs">
-                            04 / EXPERTISE
+                            04 / CONHECIMENTOS
                         </p>
 
                         <h2 className="mt-7 max-w-2xl text-4xl font-medium tracking-tight text-[#E7E2D8] sm:text-5xl lg:text-6xl">
-                            Engineering through <span className="font-serif italic text-[#E36B3F]">knowledge.</span>
+                            Engenharia através do <span className="font-serif italic text-[#E36B3F]">conhecimento.</span>
                         </h2>
                     </div>
 
                     <p className="max-w-lg text-sm leading-[1.9] text-[#A39D93] lg:justify-self-end">
-                        Technologies and practices developed throughout my professional journey, combining backend engineering, full stack development and database management.
+                        Tecnologias e práticas desenvolvidas ao longo da minha trajetória profissional, combinando engenharia backend, desenvolvimento Full Stack e gerenciamento de bancos de dados.
                     </p>
                 </div>
 
-                {/* Skill categories */}
+                {/* Categorias de conhecimento */}
                 <div className="mt-16 border-t border-white/15">
                     {skillGroups.map((group, index) => (
                         <motion.article
@@ -107,22 +107,22 @@ export function Skills() {
                     ))}
                 </div>
 
-                {/* Currently exploring */}
+                {/* Conhecimentos em desenvolvimento */}
                 <div className="mt-16 grid gap-8 border border-[#E36B3F]/25 bg-[#191816] p-6 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:p-10">
                     <div>
                         <div className="flex items-center gap-3">
                             <span className="h-2 w-2 rounded-full bg-[#E36B3F]" />
                             <p className="font-mono text-[10px] tracking-[0.2em] text-[#E36B3F]">
-                                CURRENTLY EXPLORING
+                                EM APRENDIZADO
                             </p>
                         </div>
 
                         <h3 className="mt-5 text-2xl font-medium tracking-tight text-[#E7E2D8] sm:text-3xl">
-                            Always learning. <span className="font-serif italic text-[#E36B3F]">Always evolving.</span>
+                            Sempre aprendendo. <span className="font-serif italic text-[#E36B3F]">Sempre evoluindo.</span>
                         </h3>
 
                         <p className="mt-4 max-w-md text-sm leading-[1.8] text-[#A39D93]">
-                            Expanding my knowledge in Python and artificial intelligence, exploring LLMs and AI agents through continuous learning and hands-on experimentation.
+                            Ampliando meus conhecimentos em Python e inteligência artificial, explorando LLMs e agentes de IA por meio de estudos contínuos e experimentação prática.
                         </p>
                     </div>
 
@@ -147,10 +147,10 @@ export function Skills() {
                     </div>
                 </div>
 
-                {/* Bottom detail */}
+                {/* Detalhes finais */}
                 <div className="mt-12 flex items-center justify-between border-t border-white/10 pt-5">
                     <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-[#77736D]">
-                        Technologies / Methods / Continuous learning
+                        Tecnologias / Práticas / Aprendizado contínuo
                     </span>
 
                     <span className="flex items-center gap-2 font-mono text-[9px] text-[#77736D]">

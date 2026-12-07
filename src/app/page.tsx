@@ -1,35 +1,23 @@
-"use client";
-
-// import { Sobre } from "@/components/sections/Sobre";
-// import { Formacao } from "@/components/sections/Formacao";
-// import { Carreira } from "@/components/sections/Carreira";
-// import { Skills } from "@/components/sections/Skills";
-// import { Projetos } from "@/components/sections/Projetos";
-// import { SobreDetalhado } from "@/components/sections/SobreDetalhado";
-
-import HeroSobre from "@/components/hero/HeroSobre";
-import About from "@/components/about/About";
-import Education from "@/components/education/Education";
-import Career from "@/components/career/Career";
-import Skills from "@/components/skills/Skills";
-import Projects from "@/components/projects/Projects";
-
+import { Navbar } from "@/components/layout/Navbar";
+import { Hero } from "@/components/sections/Hero";
+import { About } from "@/components/sections/About";
+import { Experience } from "@/components/sections/Experience";
+import { Projects } from "@/components/sections/Projects";
+import { Skills } from "@/components/sections/Skills";
+import { Education } from "@/components/sections/Education";
+import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
   return (
     <main>
-      {/* <Sobre /> */}
-      <HeroSobre />
+      <Navbar />
+      <Hero />
       <About />
-      <Education />
-      <Career />
-      <Skills />
+      <Experience />
       <Projects />
-      {/* <SobreDetalhado/> */}
-      {/* <Formacao /> */}
-      {/* <Carreira /> */}
-      {/* <Skills /> */}
-      {/* <Projetos /> */}
+      <Skills />
+      <Education />
+      <Contact />
     </main>
   );
 }

@@ -1,163 +1,164 @@
 "use client";
 
-import { useState } from "react";
 import { motion } from "framer-motion";
-import { Code, Server, Database, Wrench, Boxes } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-function ProficiencyBar({ level }: { level: number }) {
-  const total = 5;
-  return (
-    <div className="flex gap-1">
-      {Array.from({ length: total }).map((_, i) => (
-        <div
-          key={i}
-          className={`h-2 w-5 rounded ${
-            i < level
-              ? "bg-[var(--primary)]"
-              : "bg-[var(--border)] opacity-40"
-          }`}
-        />
-      ))}
-    </div>
-  );
-}
+const skillGroups = [
+    {
+        number: "01",
+        title: "Backend Development",
+        description: "Building APIs, business logic and server-side applications.",
+        level: "CORE FOCUS",
+        technologies: ["C#", ".NET", "ASP.NET Core", "ASP.NET Web Forms", "PHP", "Laravel", "Node.js", "REST APIs"],
+    },
+    {
+        number: "02",
+        title: "Frontend Development",
+        description: "Creating web interfaces and full stack applications.",
+        level: "PROFESSIONAL EXPERIENCE",
+        technologies: ["JavaScript", "TypeScript", "React", "Vue.js", "HTML", "CSS", "Bootstrap", "jQuery"],
+    },
+    {
+        number: "03",
+        title: "Databases",
+        description: "Working with relational databases, queries and data persistence.",
+        level: "PROFESSIONAL EXPERIENCE",
+        technologies: ["SQL Server", "MySQL", "Entity Framework Core", "SQL", "Stored Procedures"],
+    },
+    {
+        number: "04",
+        title: "Tools & Practices",
+        description: "Supporting development workflows, integrations and team collaboration.",
+        level: "DEVELOPMENT WORKFLOW",
+        technologies: ["Git", "GitHub", "Docker", "Linux", "JSON", "XML", "Scrum", "Kanban"],
+    },
+];
+
+const exploring = [
+    "Python",
+    "Artificial Intelligence",
+    "LLMs",
+    "AI Agents",
+];
 
 export function Skills() {
-  const [modoProficiencia, setModoProficiencia] = useState(false);
+    return (
+        <section id="skills" className="overflow-hidden border-t border-white/10 bg-[#101010]">
+            <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
+                {/* Section heading */}
+                <div className="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-end">
+                    <div>
+                        <p className="font-mono text-[10px] tracking-[0.22em] text-[#E36B3F] sm:text-xs">
+                            04 / EXPERTISE
+                        </p>
 
-  const categorias = [
-    {
-      titulo: "Back-End",
-      icone: <Server className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "C#", nivel: 4 },
-        { nome: ".NET / ASP.NET", nivel: 4 },
-        { nome: "PHP", nivel: 4 },
-        { nome: "Laravel", nivel: 4 },
-        { nome: "CodeIgniter", nivel: 4 },
-        { nome: "Node.js", nivel: 2 },
-        { nome: "Java", nivel: 3 },
-        { nome: "Spring Boot", nivel: 2 },
-        { nome: "Golang", nivel: 2 },
-      ],
-    },
-    {
-      titulo: "Front-End & Mobile",
-      icone: <Code className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "JavaScript", nivel: 4 },
-        { nome: "React", nivel: 3 },
-        { nome: "Next.js", nivel: 3 },
-        { nome: "Vue.js", nivel: 2 },
-        { nome: "HTML", nivel: 4 },
-        { nome: "CSS", nivel: 3 },
-        { nome: "Tailwind", nivel: 3 },
-        { nome: "Bootstrap", nivel: 4 },
-        { nome: "TypeScript", nivel: 3 },
-        { nome: "Flutter", nivel: 1 },
-        { nome: "Dart", nivel: 1 },
-        { nome: "Kotlin", nivel: 2 },
-      ],
-    },
-    {
-      titulo: "Banco de Dados",
-      icone: <Database className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "MySQL", nivel: 4 },
-        { nome: "SQL Server", nivel: 4 },
-        { nome: "MongoDB", nivel: 3 },
-        { nome: "Oracle", nivel: 3 },
-      ],
-    },
-    {
-      titulo: "Cloud & DevOps",
-      icone: <Wrench className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "Docker", nivel: 2 },
-        { nome: "Linux", nivel: 4 },
-        { nome: "Azure", nivel: 2 },
-        { nome: "AWS", nivel: 1 },
-        { nome: "Git", nivel: 4 },
-        { nome: "GitHub", nivel: 4 },
-        { nome: "Postman", nivel: 4 },
-      ],
-    },
-    {
-      titulo: "Data / BI",
-      icone: <Boxes className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "Power BI", nivel: 3 },
-        { nome: "Excel", nivel: 4 },
-      ],
-    },
-    {
-      titulo: "Fundamentos",
-      icone: <Boxes className="w-6 h-6 text-[var(--primary)]" />,
-      skills: [
-        { nome: "APIs REST", nivel: 5 },
-        { nome: "Arquitetura MVC", nivel: 5 },
-        { nome: "Clean Code", nivel: 4 },
-        { nome: "SOLID", nivel: 3 },
-        { nome: "DDD", nivel: 2 },
-        { nome: "Kanban / Scrum", nivel: 4 },
-      ],
-    },
-  ];
-
-  return (
-    <section id="skills" className="bg-dark py-20 text-white">
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="section-title text-center mb-12">Skills</h2>
-
-        <div className="flex justify-center mb-8">
-          <button
-            onClick={() => setModoProficiencia(!modoProficiencia)}
-            className="px-4 py-2 text-sm rounded border border-[var(--border)] hover:border-[var(--primary)] transition"
-          >
-            {modoProficiencia ? "Modo Simples" : "Modo Proficiência"}
-          </button>
-        </div>
-
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-          {categorias.map((cat, index) => (
-            <motion.div
-              key={index}
-              className="card hover-rise p-6"
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.15 }}
-              viewport={{ once: true }}
-            >
-              <div className="flex items-center gap-2 mb-4">
-                {cat.icone}
-                <h3 className="font-bold text-lg text-[var(--primary)]">{cat.titulo}</h3>
-              </div>
-
-              {modoProficiencia ? (
-                <div className="flex flex-col gap-2">
-                  {cat.skills.map((skill, i) => (
-                    <div key={i} className="flex items-center justify-between w-full text-sm">
-                      <span>{skill.nome}</span>
-                      <ProficiencyBar level={skill.nivel} />
+                        <h2 className="mt-7 max-w-2xl text-4xl font-medium tracking-tight text-[#E7E2D8] sm:text-5xl lg:text-6xl">
+                            Engineering through <span className="font-serif italic text-[#E36B3F]">knowledge.</span>
+                        </h2>
                     </div>
-                  ))}
+
+                    <p className="max-w-lg text-sm leading-[1.9] text-[#A39D93] lg:justify-self-end">
+                        Technologies and practices developed throughout my professional journey, combining backend engineering, full stack development and database management.
+                    </p>
                 </div>
-              ) : (
-                <div className="flex flex-wrap gap-2">
-                  {cat.skills.map((skill, i) => (
-                    <span
-                      key={i}
-                      className="px-3 py-1 text-sm bg-[var(--muted)] text-[var(--foreground)] rounded-full border border-[var(--border)]"
-                    >
-                      {skill.nome}
+
+                {/* Skill categories */}
+                <div className="mt-16 border-t border-white/15">
+                    {skillGroups.map((group, index) => (
+                        <motion.article
+                            key={group.number}
+                            initial={{ opacity: 0, y: 18 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.2 }}
+                            transition={{ duration: 0.45, delay: index * 0.06 }}
+                            className="group grid gap-7 border-b border-white/10 py-9 transition-colors duration-300 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:py-11"
+                        >
+                            <div className="min-w-0">
+                                <div className="flex items-center gap-3">
+                                    <span className="font-mono text-xs text-[#E36B3F]">
+                                        {group.number}
+                                    </span>
+                                    <span className="h-px w-7 bg-[#E36B3F]/40 transition-all duration-300 group-hover:w-12" />
+                                    <span className="font-mono text-[9px] tracking-[0.15em] text-[#77736D]">
+                                        {group.level}
+                                    </span>
+                                </div>
+
+                                <h3 className="mt-5 text-2xl font-medium tracking-tight text-[#E7E2D8] transition-colors group-hover:text-[#E36B3F] sm:text-3xl">
+                                    {group.title}<span className="text-[#E36B3F]">.</span>
+                                </h3>
+
+                                <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#77736D]">
+                                    {group.description}
+                                </p>
+                            </div>
+
+                            <div className="flex min-w-0 flex-wrap content-center gap-2.5">
+                                {group.technologies.map((technology) => (
+                                    <span
+                                        key={technology}
+                                        className="border border-white/10 px-3 py-2.5 font-mono text-[10px] text-[#C1BBB1] transition-all duration-300 hover:border-[#E36B3F]/50 hover:bg-[#E36B3F]/[0.04] hover:text-[#E7E2D8] sm:px-4 sm:text-xs"
+                                    >
+                                        {technology}
+                                    </span>
+                                ))}
+                            </div>
+                        </motion.article>
+                    ))}
+                </div>
+
+                {/* Currently exploring */}
+                <div className="mt-16 grid gap-8 border border-[#E36B3F]/25 bg-[#191816] p-6 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:p-10">
+                    <div>
+                        <div className="flex items-center gap-3">
+                            <span className="h-2 w-2 rounded-full bg-[#E36B3F]" />
+                            <p className="font-mono text-[10px] tracking-[0.2em] text-[#E36B3F]">
+                                CURRENTLY EXPLORING
+                            </p>
+                        </div>
+
+                        <h3 className="mt-5 text-2xl font-medium tracking-tight text-[#E7E2D8] sm:text-3xl">
+                            Always learning. <span className="font-serif italic text-[#E36B3F]">Always evolving.</span>
+                        </h3>
+
+                        <p className="mt-4 max-w-md text-sm leading-[1.8] text-[#A39D93]">
+                            Expanding my knowledge in Python and artificial intelligence, exploring LLMs and AI agents through continuous learning and hands-on experimentation.
+                        </p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-3 lg:justify-end">
+                        {exploring.map((technology, index) => (
+                            <motion.div
+                                key={technology}
+                                initial={{ opacity: 0, y: 12 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.35, delay: index * 0.08 }}
+                                className="flex items-center gap-3 border border-white/10 bg-[#101010] px-4 py-3"
+                            >
+                                <span className="font-mono text-[9px] text-[#E36B3F]">
+                                    0{index + 1}
+                                </span>
+                                <span className="font-mono text-xs text-[#C1BBB1]">
+                                    {technology}
+                                </span>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Bottom detail */}
+                <div className="mt-12 flex items-center justify-between border-t border-white/10 pt-5">
+                    <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-[#77736D]">
+                        Technologies / Methods / Continuous learning
                     </span>
-                  ))}
+
+                    <span className="flex items-center gap-2 font-mono text-[9px] text-[#77736D]">
+                        04 — 06
+                        <ArrowUpRight size={12} className="text-[#E36B3F]" />
+                    </span>
                 </div>
-              )}
-            </motion.div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+            </div>
+        </section>
+    );
 }
